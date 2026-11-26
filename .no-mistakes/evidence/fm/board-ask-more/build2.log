@@ -1,0 +1,15 @@
+board: /var/folders/_v/n3ls609s5kl_xrclm16774sr0000gn/T//fm-lab.Y7RWza/.lavish/bearings-board.html
+session:
+  file: /private/var/folders/_v/n3ls609s5kl_xrclm16774sr0000gn/T/fm-lab.Y7RWza/.lavish/bearings-board.html
+  url: "http://alexs-macbook-pro.tail775c4b.ts.net:4387/session/d45d8f0cc28b0d9a"
+  status: opened
+session: live
+served: /var/folders/_v/n3ls609s5kl_xrclm16774sr0000gn/T//fm-lab.Y7RWza/.lavish/bearings-board.html
+bound: lavish-d45d8f0cc28b0d9a
+already-armed: lavish-d45d8f0cc28b0d9a
+total 40
+drwx------@ 4 alexmartinez  staff    128 Nov 26 15:01 .
+drwx------@ 4 alexmartinez  staff    128 Nov 26 15:01 ..
+-rw-------@ 1 alexmartinez  staff  16306 Nov 26 15:01 232a913e1096d547.png
+-rw-------@ 1 alexmartinez  staff    234 Nov 26 15:01 342b962a57698fb4.html
+[{"asked":"How big is the dataset?","answer":"About 4 GB; see the page.","page":"bearings-board-pages/342b962a57698fb4.html"},{"asked":"What is the memory budget?","answer":"2 GB per worker; chart attached.","page":"bearings-board-pages/232a913e1096d547.png"}]
